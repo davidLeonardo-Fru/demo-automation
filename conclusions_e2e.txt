@@ -1,0 +1,20 @@
+Conclusions - E2E (SauceDemo)
+
+1. The main purchase flow was successfully automated:
+   - Login
+   - Product selection
+   - Checkout
+   - Final confirmation
+
+2. Selector strategy:
+   - Cypress tests relied on `data-test` attributes, which provide more stability than CSS selectors or XPath.
+   - This reduces test flakiness due to minor UI changes.
+
+3. Findings:
+   - The Saucedemo application is stable and consistently responsive.
+   - Cypress provides strong debugging support with screenshots and videos.
+
+4. Recommendations:
+   - Add validations for price totals in the cart.
+   - Integrate the test suite into a CI/CD pipeline (e.g., GitHub Actions).
+   - Add more negative test cases such as invalid checkout data.

@@ -1,0 +1,17 @@
+Conclusions - API (Demoblaze)
+
+1. All required test cases were automated:
+   - Successful user creation
+   - Attempt to create an existing user
+   - Successful login with valid credentials
+   - Failed login with invalid credentials
+
+2. Findings:
+   - The API does not always return standard HTTP codes. For example, it may return HTTP 200 even when an error occurs.
+   - Some responses are returned as plain text instead of JSON.
+   - Test assertions had to account for these inconsistencies.
+
+3. Recommendations:
+   - Always use unique usernames for signup to avoid collisions in test runs.
+   - Consider adding validations for authentication tokens if future APIs expand functionality.
+   - Extend the suite with performance tests, such as concurrent login requests.
